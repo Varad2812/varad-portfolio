@@ -1,5 +1,9 @@
 # Varad Rathor — portfolio
 
+**Live:** https://varad-portfolio-steel.vercel.app/
+
+**Source:** https://github.com/Varad2812/varad-portfolio/tree/codex/portfolio-launch
+
 An original, responsive portfolio built with HTML, CSS and JavaScript. No frontend framework, runtime package dependencies, database or API keys. Fonts are self-hosted; project screenshots come from Varad’s Baton repository.
 
 ```sh
